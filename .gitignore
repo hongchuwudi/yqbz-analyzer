@@ -1,0 +1,22 @@
+# 下载的壁纸文件
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 临时分析文件（JS源码/页面快照）
+ysrc/
+
+# Claude
+.claude/
+
+# 系统文件
+.DS_Store
+Thumbs.db
